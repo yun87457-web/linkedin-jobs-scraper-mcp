@@ -1,0 +1,39 @@
+{
+  "name": "linkedin-jobs-scraper-mcp",
+  "version": "1.0.0",
+  "description": "Cookie-free LinkedIn jobs scraper & MCP server with live 12,547-board Workday, Greenhouse, Ashby & Lever ATS ghost-job verification, direct ATS apply URLs, salaries, and hiring intelligence dossiers.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "linkedin-jobs-scraper-mcp": "bin/mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "linkedin",
+    "linkedin-jobs",
+    "jobs-api",
+    "ats",
+    "ghost-jobs",
+    "workday",
+    "greenhouse",
+    "ashby",
+    "lever",
+    "hiring-signals",
+    "apify"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yun87457-web/linkedin-jobs-scraper-mcp.git"
+  },
+  "homepage": "https://apify.com/spiky_closet/linkedin-jobs-scraper",
+  "mcpName": "io.github.yun87457-web/linkedin-jobs-scraper-mcp"
+}
