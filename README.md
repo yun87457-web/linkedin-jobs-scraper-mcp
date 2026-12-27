@@ -30,7 +30,7 @@ Or connect via Streamable HTTP at `https://spiky-closet--linkedin-jobs-scraper.a
 
 ## Environment Variables
 
-- `APIFY_TOKEN` sets your Apify token (`$0.35/1K` full details, `$0.22/1K` Gold+, `$0.10/1K` listings-only, `$0.06/1K` Gold+, `$1.00/1K` company dossiers, `$0.65/1K` Gold+, `$0` start fee, `$0` closed or filtered jobs).
+- `APIFY_TOKEN` sets your Apify token (`$0.24/1K` full details, `$0.18/1K` Gold+, `$0.08/1K` listings-only, `$0.05/1K` Gold+, `$0.65/1K` company dossiers, `$0.45/1K` Gold+, `$0` start fee, `$0` closed or filtered jobs; 20,800+ details free/mo on `$5` credit).
 - `LINKEDIN_MCP_URL` optionally points at a standalone MCP endpoint.
 - `LINKEDIN_API_KEY` sends `X-API-Key` when targeting a custom standalone endpoint.
 
