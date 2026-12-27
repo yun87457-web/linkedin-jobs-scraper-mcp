@@ -2,7 +2,7 @@
 
 ![LinkedIn Jobs Scraper & API Benchmarks and Architecture](https://raw.githubusercontent.com/yun87457-web/linkedin-jobs-scraper-mcp/main/assets/linkedin-scraper-v2-overview.png)
 
-Cookie-based LinkedIn scrapers get accounts locked and bill you for stale reposts. This zero-dependency stdio MCP wrapper connects to our cookie-free Go engine (`89 MB` peak RSS, `0.6s` to `5.4s` live latency, `6 calls / 5 jobs`), which cross-checks postings against **12,548 live 4-ATS boards** (`greenhouse 5,642`, `ashby 3,771`, `lever 1,663`, `workday 1,472`) to flag closed roles and recover direct ATS apply URLs.
+Cookie-based LinkedIn scrapers get accounts locked and bill you for stale reposts. This zero-dependency stdio MCP wrapper (`1.0.1`) connects to our cookie-free Go engine (core `v1.1.0`, Apify build `1.0.6`, `89 MB` peak RSS, `0.6s` to `5.4s` live latency, `6 calls / 5 jobs`), which cross-checks postings against **12,548 live 4-ATS boards** (`greenhouse 5,642`, `ashby 3,771`, `lever 1,663`, `workday 1,472`) to flag closed roles and recover direct ATS apply URLs.
 
 ## Tools
 
@@ -30,7 +30,7 @@ Or connect via Streamable HTTP at `https://spiky-closet--linkedin-jobs-scraper.a
 
 ## Environment Variables
 
-- `APIFY_TOKEN` sets your Apify token (`$0.50/1K` full details, `$0.35/1K` Gold+, `$0.15/1K` listings-only, `$0` start fee, `$0` closed or filtered jobs).
+- `APIFY_TOKEN` sets your Apify token (`$0.35/1K` full details, `$0.22/1K` Gold+, `$0.10/1K` listings-only, `$0.06/1K` Gold+, `$1.00/1K` company dossiers, `$0.65/1K` Gold+, `$0` start fee, `$0` closed or filtered jobs).
 - `LINKEDIN_MCP_URL` optionally points at a standalone MCP endpoint.
 - `LINKEDIN_API_KEY` sends `X-API-Key` when targeting a custom standalone endpoint.
 
