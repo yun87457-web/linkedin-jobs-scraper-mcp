@@ -2,13 +2,15 @@
 
 Thin stdio MCP wrapper for the cookie-free **LinkedIn Jobs Scraper & API | ATS Verify & MCP** Actor on Apify (`spiky_closet/linkedin-jobs-scraper`).
 
-Searches public LinkedIn job postings without login or cookies, cross-references them against **12,547 live Workday, Greenhouse, Ashby, and Lever ATS boards (13,763 sites)** to verify open roles, recover direct ATS apply URLs, normalize salaries to USD, and surface factual staleness signals.
+Searches public LinkedIn job postings without login or cookies, cross-references them against **12,548 live Workday, Greenhouse, Ashby, and Lever ATS boards** to verify open roles, recover direct ATS apply URLs, normalize salaries to USD, and surface factual staleness signals.
+
+![LinkedIn Jobs Scraper & API Benchmarks and Architecture](https://raw.githubusercontent.com/yun87457-web/linkedin-jobs-scraper-mcp/main/assets/linkedin-scraper-v2-overview.png)
 
 ## Tools
 
-- `search_linkedin_jobs` — Search public LinkedIn jobs with optional workplace, salary, company, and ATS filters.
+- `search_linkedin_jobs` — Search public LinkedIn jobs with workplace, employment type, seniority, salary, title/tech, company size/followers, recruiter, YC/SEC, and ATS filters.
 - `verify_linkedin_job_ats` — Batch ghost-job / closed-role verification for 1–20 LinkedIn job IDs or URLs (`$0` on confirmed closed/404).
-- `get_linkedin_hiring_signals` — 1-row-per-company hiring dossiers combining LinkedIn volume, R2 ATS board counts, or adaptive SMB sampling.
+- `get_linkedin_hiring_signals` — 1-row-per-company hiring dossiers combining LinkedIn volume, R2 ATS board aggregates, or adaptive SMB sampling.
 
 ## Quick Start (Claude Desktop, Cursor, Windsurf)
 

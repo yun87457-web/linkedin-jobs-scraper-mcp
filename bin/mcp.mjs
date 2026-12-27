@@ -1,11 +1,21 @@
 #!/usr/bin/env node
 import readline from "node:readline";
 
-const ENDPOINT =
-  process.env.LINKEDIN_MCP_URL ||
+const DEFAULT_ENDPOINT =
   "https://spiky-closet--linkedin-jobs-scraper.apify.actor/mcp";
-const APIFY_TOKEN = process.env.APIFY_TOKEN || "";
-const API_KEY = process.env.LINKEDIN_API_KEY || "";
+const ENDPOINT = (process.env.LINKEDIN_MCP_URL || DEFAULT_ENDPOINT).trim();
+const APIFY_TOKEN = (process.env.APIFY_TOKEN || "").trim();
+const API_KEY = (process.env.LINKEDIN_API_KEY || "").trim();
+const IS_APIFY_ENDPOINT =
+  ENDPOINT === DEFAULT_ENDPOINT || /\.apify\.actor\b/i.test(ENDPOINT);
+const MISSING_TOKEN_MSG =
+  "Missing APIFY_TOKEN environment variable for Apify Standby MCP endpoint (" +
+  ENDPOINT +
+  "). Set APIFY_TOKEN (get one at https://console.apify.com/settings/integrations) in your MCP client config, or set LINKEDIN_MCP_URL and LINKEDIN_API_KEY for a standalone server.";
+
+if (IS_APIFY_ENDPOINT && !APIFY_TOKEN && !API_KEY) {
+  process.stderr.write(`[linkedin-jobs-scraper-mcp] ${MISSING_TOKEN_MSG}\n`);
+}
 
 const rl = readline.createInterface({
   input: process.stdin,
@@ -27,7 +37,33 @@ rl.on("line", async (line) => {
     return;
   }
 
-  const headers = { "Content-Type": "application/json" };
+  if (IS_APIFY_ENDPOINT && !APIFY_TOKEN && !API_KEY) {
+    if (req.id === undefined) {
+      return;
+    }
+    if (req.method === "tools/call") {
+      writeMsg({
+        jsonrpc: "2.0",
+        id: req.id,
+        result: {
+          isError: true,
+          content: [{ type: "text", text: MISSING_TOKEN_MSG }],
+        },
+      });
+    } else {
+      writeMsg({
+        jsonrpc: "2.0",
+        id: req.id,
+        error: { code: -32001, message: MISSING_TOKEN_MSG },
+      });
+    }
+    return;
+  }
+
+  const headers = {
+    "Content-Type": "application/json",
+    Accept: "application/json",
+  };
   if (API_KEY) {
     headers["X-API-Key"] = API_KEY;
   } else if (APIFY_TOKEN) {
