@@ -3,7 +3,50 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LinkedIn Jobs Scraper &amp; 4-ATS Verifier — Live Coverage Checker (12,547 Boards)</title>
+  <title>LinkedIn Jobs Scraper &amp; 4-ATS Verifier | Coverage Checker (12,548 Live Boards)</title>
+  <meta name="description" content="Cookie-free LinkedIn jobs scraper and 4-ATS ghost-job verifier checked against 12,548 live boards (Greenhouse 5,642, Ashby 3,771, Lever 1,663, Workday 1,472). $0.50/1K details, $0 start fee." />
+  <link rel="canonical" href="https://yun87457-web.github.io/linkedin-jobs-scraper-mcp/" />
+  <meta property="og:title" content="LinkedIn Jobs Scraper &amp; 4-ATS Verifier | 12,548 Live Boards" />
+  <meta property="og:description" content="Skip cookie bans and stale reposts. Go engine verifies LinkedIn listings against 12,548 live Workday, Greenhouse, Ashby, and Lever boards in 89 MB RAM." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yun87457-web.github.io/linkedin-jobs-scraper-mcp/" />
+  <meta property="og:image" content="https://raw.githubusercontent.com/yun87457-web/linkedin-jobs-scraper-mcp/main/assets/linkedin-scraper-v2-overview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="LinkedIn Jobs Scraper &amp; 4-ATS Verifier | 12,548 Live Boards" />
+  <meta name="twitter:description" content="Check if any employer is indexed for live 4-ATS ghost-job verification and direct apply URL recovery." />
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/yun87457-web/linkedin-jobs-scraper-mcp/main/assets/linkedin-scraper-v2-overview.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "LinkedIn Jobs Scraper & 4-ATS Ghost-Job Verifier",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Web, Linux, macOS, Windows",
+    "url": "https://yun87457-web.github.io/linkedin-jobs-scraper-mcp/",
+    "downloadUrl": "https://apify.com/spiky_closet/linkedin-jobs-scraper",
+    "image": "https://raw.githubusercontent.com/yun87457-web/linkedin-jobs-scraper-mcp/main/assets/linkedin-scraper-v2-overview.png",
+    "description": "Cookie-free Go LinkedIn jobs scraper and MCP server cross-checked against 12,548 live Greenhouse, Ashby, Lever, and Workday boards to flag stale reposts and recover direct apply URLs.",
+    "author": {
+      "@type": "Organization",
+      "name": "AdPulse Labs",
+      "url": "https://github.com/yun87457-web/adpulse-mcp-servers"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Free $5/mo Apify credit covers up to 10,000 full job details/month ($0.50/1K, $0.35 Gold+, $0 start fee, $0 closed/404 rows)."
+    },
+    "sameAs": [
+      "https://apify.com/spiky_closet/linkedin-jobs-scraper",
+      "https://rapidapi.com/HYunLe/api/linkedin-jobs-scraper-4-ats-ghost-job-verifier-api",
+      "https://api.market/store/adpulse-labs",
+      "https://github.com/yun87457-web/linkedin-jobs-scraper-mcp",
+      "https://linkedin.openagentgateway.shop",
+      "https://openagentgateway.shop/"
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #0b0f17;
@@ -23,22 +66,31 @@
       color: var(--text);
       line-height: 1.5;
     }
-    .wrap { max-width: 1080px; margin: 0 auto; padding: 36px 20px 64px; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 32px 20px 48px; }
     header { margin-bottom: 22px; }
-    h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: -0.02em; }
-    .sub { color: var(--muted); font-size: 15px; margin: 0 0 16px; }
-    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+    .hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 22px; align-items: center; margin-bottom: 18px; }
+    @media (max-width: 860px) { .hero { grid-template-columns: 1fr; } }
+    h1 { font-size: 27px; margin: 0 0 8px; letter-spacing: -0.02em; line-height: 1.2; }
+    .sub { color: var(--muted); font-size: 14.5px; margin: 0 0 14px; }
+    .bench { margin: 0; }
+    .bench img {
+      width: 100%; height: auto; display: block; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--card);
+    }
+    .bench figcaption { font-size: 11.5px; color: var(--muted); margin-top: 6px; text-align: right; }
+    .bench figcaption a { color: #6ee7b7; text-decoration: none; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 8px; }
     .cta {
-      display: inline-block; padding: 9px 15px; border-radius: 9px;
+      display: inline-block; padding: 9px 14px; border-radius: 9px;
       text-decoration: none; font-weight: 600; font-size: 13px;
       background: var(--accent); color: #052e16;
     }
     .cta.secondary { background: var(--card); border: 1px solid var(--border); color: var(--text); }
-    .stats { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
-    .stat { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; font-size: 12px; color: var(--muted); }
+    .stats { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+    .stat { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; font-size: 12.5px; color: var(--muted); }
     .stat strong { color: #fff; font-size: 16px; display: block; }
     input[type="search"] {
-      width: 100%; padding: 14px 16px; font-size: 15px;
+      width: 100%; padding: 14px 16px; font-size: 15.5px;
       border-radius: 12px; border: 1px solid #2b3a55;
       background: #0f1522; color: #fff; outline: none; margin-bottom: 12px;
     }
@@ -49,7 +101,7 @@
       border-radius: 8px; padding: 7px 12px; font-size: 13px; cursor: pointer;
     }
     button.pill.active { background: var(--accent); border-color: var(--accent); color: #052e16; font-weight: 600; }
-    .meta-bar { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-bottom: 10px; }
+    .meta-bar { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-bottom: 10px; gap: 8px; flex-wrap: wrap; }
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 12px; }
     .card {
       background: var(--card); border: 1px solid var(--border); border-radius: 12px;
@@ -76,24 +128,45 @@
     }
     .btn:hover { border-color: var(--accent2); }
     .more { margin-top: 18px; text-align: center; }
+    .footer-links {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .footer-row { display: flex; flex-wrap: wrap; gap: 10px 16px; margin-bottom: 10px; align-items: center; }
+    .footer-row strong { color: var(--text); font-size: 12.5px; }
+    .footer-links a { color: #6ee7b7; text-decoration: none; }
+    .footer-links a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
-      <h1>LinkedIn Jobs Scraper &amp; 4-ATS Verifier — Coverage Checker</h1>
-      <p class="sub">Check instantly whether a company is indexed in our live Workday, Greenhouse, Ashby, and Lever verification engine for direct ATS apply URLs and ghost-job checks.</p>
-      <div class="cta-row">
-        <a class="cta" href="https://apify.com/spiky_closet/linkedin-jobs-scraper" target="_blank" rel="noopener">Run on Apify ($0 Start)</a>
-        <a class="cta secondary" href="https://github.com/yun87457-web/linkedin-jobs-scraper-mcp" target="_blank" rel="noopener">MCP &amp; Docs</a>
-        <a class="cta secondary" href="https://rapidapi.com/HYunLe/api/linkedin-jobs-scraper-4-ats-ghost-job-verifier-api" target="_blank" rel="noopener">RapidAPI</a>
+      <div class="hero">
+        <div>
+          <h1>LinkedIn Jobs Scraper &amp; 4-ATS Verifier</h1>
+          <p class="sub">Cookie scrapers get locked and bill you for stale reposts. This cookie-free Go engine runs in 89 MB RAM and checks LinkedIn jobs against 12,548 live ATS boards for ghost-job flags and direct apply links.</p>
+          <div class="cta-row">
+            <a class="cta" href="https://apify.com/spiky_closet/linkedin-jobs-scraper" target="_blank" rel="noopener">Run on Apify ($0.50/1K, $0 Start)</a>
+            <a class="cta secondary" href="https://rapidapi.com/HYunLe/api/linkedin-jobs-scraper-4-ats-ghost-job-verifier-api" target="_blank" rel="noopener">RapidAPI</a>
+            <a class="cta secondary" href="https://github.com/yun87457-web/linkedin-jobs-scraper-mcp" target="_blank" rel="noopener">GitHub &amp; MCP</a>
+          </div>
+        </div>
+        <figure class="bench">
+          <a href="https://raw.githubusercontent.com/yun87457-web/linkedin-jobs-scraper-mcp/main/assets/linkedin-scraper-v2-overview.png" target="_blank" rel="noopener">
+            <img src="https://raw.githubusercontent.com/yun87457-web/linkedin-jobs-scraper-mcp/main/assets/linkedin-scraper-v2-overview.png" alt="LinkedIn Jobs Scraper and 4-ATS Verifier measured benchmarks and architecture" />
+          </a>
+          <figcaption>Measured live production stats. <a href="https://raw.githubusercontent.com/yun87457-web/linkedin-jobs-scraper-mcp/main/assets/linkedin-scraper-v2-overview.png" target="_blank" rel="noopener">Open full PNG</a></figcaption>
+        </figure>
       </div>
       <div class="stats" id="stats">
-        <div class="stat"><strong id="s-total">—</strong>Indexed Employers</div>
-        <div class="stat"><strong id="s-wd">—</strong>Workday</div>
-        <div class="stat"><strong id="s-gh">—</strong>Greenhouse</div>
-        <div class="stat"><strong id="s-ash">—</strong>Ashby</div>
-        <div class="stat"><strong id="s-lv">—</strong>Lever (US+EU)</div>
+        <div class="stat"><strong id="s-total">-</strong>Snapshot Employers</div>
+        <div class="stat"><strong id="s-wd">-</strong>Workday</div>
+        <div class="stat"><strong id="s-gh">-</strong>Greenhouse</div>
+        <div class="stat"><strong id="s-ash">-</strong>Ashby</div>
+        <div class="stat"><strong id="s-lv">-</strong>Lever (US+EU)</div>
       </div>
     </header>
     <input type="search" id="q" placeholder="Search company name, domain, slug, or ticker (e.g. Stripe, OpenAI, NVIDIA, Palantir)..." />
@@ -106,9 +179,30 @@
       <button class="pill" data-p="yc">YC Backed</button>
       <button class="pill" data-p="sec">Public / Ticker</button>
     </div>
-    <div class="meta-bar"><span id="count">Loading index...</span><span>Static $0 checker • Snapshot matches embedded directory</span></div>
+    <div class="meta-bar"><span id="count">Loading index...</span><span>Static $0 snapshot (12,547 boards) | Live gateway indexes 12,548 boards</span></div>
     <div class="grid" id="grid"></div>
     <div class="more"><button class="pill" id="more" style="display:none;">Show more</button></div>
+
+    <footer class="footer-links">
+      <div class="footer-row">
+        <strong>Also Available On:</strong>
+        <a href="https://apify.com/spiky_closet/linkedin-jobs-scraper" target="_blank" rel="noopener">Apify</a>
+        <a href="https://rapidapi.com/HYunLe/api/linkedin-jobs-scraper-4-ats-ghost-job-verifier-api" target="_blank" rel="noopener">RapidAPI</a>
+        <a href="https://api.market/store/adpulse-labs" target="_blank" rel="noopener">API.market</a>
+        <a href="https://github.com/yun87457-web/adpulse-mcp-servers/blob/main/docs/o11-gateway.md#linkedin" target="_blank" rel="noopener">o11 Docs</a>
+        <a href="https://linkedin.openagentgateway.shop/healthz" target="_blank" rel="noopener">Live Gateway Health</a>
+        <a href="https://github.com/yun87457-web/adpulse-mcp-servers" target="_blank" rel="noopener">AdPulse Labs Hub</a>
+        <a href="https://openagentgateway.shop/" target="_blank" rel="noopener">openagentgateway.shop</a>
+      </div>
+      <div class="footer-row">
+        <strong>More Coverage Checkers:</strong>
+        <a href="https://yun87457-web.github.io/workday-jobs-scraper-mcp/">Workday (2,687 portals)</a>
+        <a href="https://yun87457-web.github.io/greenhouse-jobs-scraper-mcp/">Greenhouse (5,642)</a>
+        <a href="https://yun87457-web.github.io/ashby-jobs-scraper-mcp/">Ashby (3,683 public)</a>
+        <a href="https://yun87457-web.github.io/lever-jobs-scraper-mcp/">Lever US+EU (1,663)</a>
+      </div>
+      <div>Independent tool by AdPulse Labs. Not affiliated with LinkedIn, Microsoft, Workday, Greenhouse, Ashby, or Lever.</div>
+    </footer>
   </div>
   <script>
     const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
