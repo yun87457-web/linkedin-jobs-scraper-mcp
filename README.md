@@ -2,7 +2,7 @@
 
 ![LinkedIn Jobs Scraper & API Benchmarks and Architecture](https://raw.githubusercontent.com/yun87457-web/linkedin-jobs-scraper-mcp/main/assets/linkedin-scraper-v2-overview.png)
 
-Cookie-based LinkedIn scrapers get accounts locked and bill you for stale reposts. This zero-dependency stdio MCP wrapper (`1.0.1`) connects to our cookie-free Go engine (core `v1.1.0`, Apify build `1.0.7`, `89 MB` peak RSS, `0.6s` to `5.4s` live latency, `6 calls / 5 jobs`), which cross-checks postings against **12,548 live 4-ATS boards** (`greenhouse 5,642`, `ashby 3,771`, `lever 1,663`, `workday 1,472`) to flag closed roles and recover direct ATS apply URLs.
+Cookie-based LinkedIn scrapers get accounts locked and bill you for stale reposts. This zero-dependency stdio MCP wrapper (`1.0.1`) connects to our cookie-free Go engine (core `v1.1.0`, Apify build `1.0.7`, `89 MB` peak RSS, `0.6s` to `5.4s` live latency, `6 calls / 5 jobs`), which cross-checks postings against **13,000+ live 4-ATS boards** (`greenhouse 5,650`, `ashby 3,771`, `lever 1,663`, `workday 1,988` tenant boards) to flag closed roles and recover direct ATS apply URLs.
 
 ## Tools
 

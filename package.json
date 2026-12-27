@@ -1,7 +1,7 @@
 {
   "name": "linkedin-jobs-scraper-mcp",
   "version": "1.0.1",
-  "description": "Cookie-free LinkedIn jobs scraper & MCP server with live 12,548-board Workday, Greenhouse, Ashby & Lever ATS ghost-job verification, direct ATS apply URLs, salaries, and hiring intelligence dossiers.",
+  "description": "Cookie-free LinkedIn jobs scraper & MCP server with live 13,000+ board Workday, Greenhouse, Ashby & Lever ATS ghost-job verification, direct ATS apply URLs, salaries, and hiring intelligence dossiers.",
   "type": "module",
   "license": "MIT",
   "bin": {
