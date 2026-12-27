@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LinkedIn Jobs Scraper &amp; 4-ATS Verifier — Live Coverage Checker (12,547 Boards)</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #121826;
+      --border: #1f293d;
+      --text: #e6edf7;
+      --muted: #8b9bb4;
+      --accent: #10b981;
+      --accent2: #3b82f6;
+      --chip: #1a2438;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 36px 20px 64px; }
+    header { margin-bottom: 22px; }
+    h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); font-size: 15px; margin: 0 0 16px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+    .cta {
+      display: inline-block; padding: 9px 15px; border-radius: 9px;
+      text-decoration: none; font-weight: 600; font-size: 13px;
+      background: var(--accent); color: #052e16;
+    }
+    .cta.secondary { background: var(--card); border: 1px solid var(--border); color: var(--text); }
+    .stats { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+    .stat { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; font-size: 12px; color: var(--muted); }
+    .stat strong { color: #fff; font-size: 16px; display: block; }
+    input[type="search"] {
+      width: 100%; padding: 14px 16px; font-size: 15px;
+      border-radius: 12px; border: 1px solid #2b3a55;
+      background: #0f1522; color: #fff; outline: none; margin-bottom: 12px;
+    }
+    input[type="search"]:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(16,185,129,0.2); }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    button.pill {
+      background: var(--card); color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 7px 12px; font-size: 13px; cursor: pointer;
+    }
+    button.pill.active { background: var(--accent); border-color: var(--accent); color: #052e16; font-weight: 600; }
+    .meta-bar { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-bottom: 10px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 12px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 14px 16px; display: flex; flex-direction: column; gap: 9px;
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .co-name { font-weight: 600; font-size: 15px; color: #fff; }
+    .badge {
+      background: rgba(16,185,129,0.14); color: #34d399; border: 1px solid rgba(16,185,129,0.3);
+      font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+    }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; }
+    .tag { background: var(--chip); color: var(--muted); padding: 2px 7px; border-radius: 6px; text-decoration: none; }
+    .tag.wd { background: rgba(59,130,246,0.18); color: #93c5fd; }
+    .tag.gh { background: rgba(16,185,129,0.18); color: #6ee7b7; }
+    .tag.ash { background: rgba(168,85,247,0.18); color: #d8b4fe; }
+    .tag.lv { background: rgba(245,158,11,0.18); color: #fcd34d; }
+    .tag.yc { background: rgba(249,115,22,0.18); color: #fdba74; }
+    .actions { display: flex; gap: 8px; }
+    .btn {
+      flex: 1; background: #172338; color: #cfe0ff; border: 1px solid #263859;
+      border-radius: 8px; padding: 6px 9px; font-size: 12px; text-align: center;
+      text-decoration: none; cursor: pointer;
+    }
+    .btn:hover { border-color: var(--accent2); }
+    .more { margin-top: 18px; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>LinkedIn Jobs Scraper &amp; 4-ATS Verifier — Coverage Checker</h1>
+      <p class="sub">Check instantly whether a company is indexed in our live Workday, Greenhouse, Ashby, and Lever verification engine for direct ATS apply URLs and ghost-job checks.</p>
+      <div class="cta-row">
+        <a class="cta" href="https://apify.com/spiky_closet/linkedin-jobs-scraper" target="_blank" rel="noopener">Run on Apify ($0 Start)</a>
+        <a class="cta secondary" href="https://github.com/yun87457-web/linkedin-jobs-scraper-mcp" target="_blank" rel="noopener">MCP &amp; Docs</a>
+        <a class="cta secondary" href="https://rapidapi.com/HYunLe/api/linkedin-jobs-scraper-4-ats-ghost-job-verifier-api" target="_blank" rel="noopener">RapidAPI</a>
+      </div>
+      <div class="stats" id="stats">
+        <div class="stat"><strong id="s-total">—</strong>Indexed Employers</div>
+        <div class="stat"><strong id="s-wd">—</strong>Workday</div>
+        <div class="stat"><strong id="s-gh">—</strong>Greenhouse</div>
+        <div class="stat"><strong id="s-ash">—</strong>Ashby</div>
+        <div class="stat"><strong id="s-lv">—</strong>Lever (US+EU)</div>
+      </div>
+    </header>
+    <input type="search" id="q" placeholder="Search company name, domain, slug, or ticker (e.g. Stripe, OpenAI, NVIDIA, Palantir)..." />
+    <div class="filters" id="filters">
+      <button class="pill active" data-p="all">All ATS</button>
+      <button class="pill" data-p="workday">Workday</button>
+      <button class="pill" data-p="greenhouse">Greenhouse</button>
+      <button class="pill" data-p="ashby">Ashby</button>
+      <button class="pill" data-p="lever">Lever</button>
+      <button class="pill" data-p="yc">YC Backed</button>
+      <button class="pill" data-p="sec">Public / Ticker</button>
+    </div>
+    <div class="meta-bar"><span id="count">Loading index...</span><span>Static $0 checker • Snapshot matches embedded directory</span></div>
+    <div class="grid" id="grid"></div>
+    <div class="more"><button class="pill" id="more" style="display:none;">Show more</button></div>
+  </div>
+  <script>
+    const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+    const pClass = { workday: "wd", greenhouse: "gh", ashby: "ash", lever: "lv" };
+    let boards = [], activeFilter = "all", limit = 60, filtered = [];
+
+    function render() {
+      const q = document.getElementById("q").value.trim().toLowerCase();
+      filtered = boards.filter((b) => {
+        if (activeFilter === "yc" && !b.y) return false;
+        if (activeFilter === "sec" && !b.t) return false;
+        if (["workday", "greenhouse", "ashby", "lever"].includes(activeFilter) && b.p !== activeFilter) return false;
+        if (!q) return true;
+        return (b.n || "").toLowerCase().includes(q) || (b.s || "").toLowerCase().includes(q) ||
+          (b.d || "").toLowerCase().includes(q) || (b.t || "").toLowerCase().includes(q);
+      });
+      document.getElementById("count").textContent = `Showing ${Math.min(limit, filtered.length).toLocaleString()} of ${filtered.length.toLocaleString()} matching employers`;
+      const slice = filtered.slice(0, limit);
+      document.getElementById("grid").innerHTML = slice.map((b) => {
+        const jobs = b.j ? `${b.j.toLocaleString()} jobs` : "Indexed";
+        const tags = [
+          `<span class="tag ${pClass[b.p] || ""}">${esc(b.p)}</span>`,
+          b.d ? `<span class="tag">${esc(b.d)}</span>` : "",
+          b.y ? `<span class="tag yc">YC ${esc(b.y)}</span>` : "",
+          b.t ? `<span class="tag">${esc(b.t)}</span>` : "",
+        ].filter(Boolean).join("");
+        const link = b.u ? `<a class="btn" href="${esc(b.u)}" target="_blank" rel="noopener">ATS Board</a>` : "";
+        const li = b.l ? `<a class="btn" href="${esc(b.l)}" target="_blank" rel="noopener">LinkedIn</a>` : "";
+        return `<div class="card"><div class="card-top"><div class="co-name">${esc(b.n)}</div><div class="badge">${esc(jobs)}</div></div><div class="tags">${tags}</div><div class="actions">${link}${li}</div></div>`;
+      }).join("");
+      document.getElementById("more").style.display = filtered.length > limit ? "inline-block" : "none";
+    }
+
+    document.getElementById("q").addEventListener("input", () => { limit = 60; render(); });
+    document.getElementById("more").addEventListener("click", () => { limit += 60; render(); });
+    document.getElementById("filters").addEventListener("click", (e) => {
+      if (!e.target.matches("button.pill")) return;
+      document.querySelectorAll("#filters .pill").forEach((el) => el.classList.remove("active"));
+      e.target.classList.add("active");
+      activeFilter = e.target.dataset.p;
+      limit = 60;
+      render();
+    });
+
+    fetch("./ats_coverage_public.json")
+      .then((r) => r.json())
+      .then((d) => {
+        boards = d.boards || [];
+        document.getElementById("s-total").textContent = (d.totalBoards || boards.length).toLocaleString();
+        document.getElementById("s-wd").textContent = ((d.counts && d.counts.workday) || 0).toLocaleString();
+        document.getElementById("s-gh").textContent = ((d.counts && d.counts.greenhouse) || 0).toLocaleString();
+        document.getElementById("s-ash").textContent = ((d.counts && d.counts.ashby) || 0).toLocaleString();
+        document.getElementById("s-lv").textContent = ((d.counts && d.counts.lever) || 0).toLocaleString();
+        render();
+      })
+      .catch(() => { document.getElementById("count").textContent = "Failed to load coverage index."; });
+  </script>
+</body>
+</html>
