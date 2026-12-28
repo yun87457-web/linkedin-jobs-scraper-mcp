@@ -282,8 +282,24 @@ const rl = readline.createInterface({
   crlfDelay: Infinity,
 });
 
+function ensureStructuredContent(obj) {
+  const res = obj?.result;
+  if (!res || res.isError || res.structuredContent !== undefined || !Array.isArray(res.content)) {
+    return obj;
+  }
+  const txt = res.content.find((c) => c?.type === "text" && typeof c.text === "string")?.text;
+  if (!txt) return obj;
+  try {
+    const parsed = JSON.parse(txt);
+    if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+      res.structuredContent = parsed;
+    }
+  } catch {}
+  return obj;
+}
+
 function writeMsg(obj) {
-  process.stdout.write(JSON.stringify(obj) + "\n");
+  process.stdout.write(JSON.stringify(ensureStructuredContent(obj)) + "\n");
 }
 
 rl.on("line", async (line) => {
