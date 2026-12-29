@@ -1,8 +1,9 @@
 #!/usr/bin/env node
+import { readFileSync } from "node:fs";
 import readline from "node:readline";
 
 const SERVER_NAME = "linkedin-jobs-scraper-mcp";
-const SERVER_VERSION = "1.0.1";
+const SERVER_VERSION = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8")).version;
 const DEFAULT_ENDPOINT =
   "https://spiky-closet--linkedin-jobs-scraper.apify.actor/mcp";
 const ENDPOINT = (process.env.LINKEDIN_MCP_URL || DEFAULT_ENDPOINT).trim();
