@@ -1,0 +1,21 @@
+{
+  "node": "n8n-nodes-adpulse-linkedin-jobs.linkedInJobs",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Sales",
+    "Data & Storage"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://rapidapi.com/HYunLe/api/linkedin-jobs-scraper-4-ats-ghost-job-verifier-api"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://rapidapi.com/HYunLe/api/linkedin-jobs-scraper-4-ats-ghost-job-verifier-api"
+      }
+    ]
+  }
+}
