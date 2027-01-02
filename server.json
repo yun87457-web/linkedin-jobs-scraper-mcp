@@ -7,16 +7,16 @@
     "url": "https://github.com/yun87457-web/linkedin-jobs-scraper-mcp",
     "source": "github"
   },
-  "version": "1.0.3",
+  "version": "1.0.4",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://spiky-closet--linkedin-jobs-scraper.apify.actor/mcp",
+      "url": "https://linkedin.openagentgateway.shop/mcp",
       "headers": [
         {
-          "name": "Authorization",
-          "description": "Apify Bearer token (format: Bearer <YOUR_APIFY_TOKEN>)",
-          "isRequired": true,
+          "name": "X-API-Key",
+          "description": "Optional for MCP discovery (initialize/tools/list). Required for tools/call.",
+          "isRequired": false,
           "isSecret": true
         }
       ]
